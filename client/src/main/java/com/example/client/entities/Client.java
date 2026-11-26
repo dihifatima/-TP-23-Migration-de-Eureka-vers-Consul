@@ -19,5 +19,13 @@ public class Client {
     private Long id;
     private String nom;
     private Float age;
+	public Client(Long id, String nom, Float age) {
+		super();
+		this.id = id;
+		this.nom = nom;
+		this.age = age;
+	}
+    
+    
 }
 
