@@ -1,6 +1,6 @@
 # TP23 : Migration de Eureka vers Consul
  
-Application **microservices Spring Cloud** (gestion de voitures et de clients) utilisée pour migrer la découverte de services de **Netflix Eureka** vers **HashiCorp Consul**.
+Application **microservices Spring Cloud** (gestion de voitures et de  clients) utilisée pour migrer la découverte de services de **Netflix Eureka** vers **HashiCorp Consul**.
  
 - **Étudiante** : Dihi Fatima, 2DSI, EMSI Marrakech
 - **Module** : JEE / Microservices
